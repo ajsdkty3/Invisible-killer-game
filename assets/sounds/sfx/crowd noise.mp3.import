@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://drtpilym5t7h5"
+path="res://.godot/imported/crowd noise.mp3-7ad324c7b1348c0fd062e43906c110a4.mp3str"
+
+[deps]
+
+source_file="res://assets/sounds/sfx/crowd noise.mp3"
+dest_files=["res://.godot/imported/crowd noise.mp3-7ad324c7b1348c0fd062e43906c110a4.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
